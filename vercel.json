@@ -1,13 +1,13 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "src",
   "cleanUrls": true,
   "rewrites": [
     {
       "source": "/api/send-email",
       "destination": "/api/send-email.js"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/src/$1"
     }
   ]
 }

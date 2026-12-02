@@ -15,7 +15,7 @@ app.use(cors());
 app.use(express.json());
 
 // Serve static files from the 'src' directory
-app.use(express.static(path.join(__dirname, 'src')));
+app.use(express.static(path.join(__dirname, 'src'), { extensions: ['html'] }));
 
 // Helper to sanitize environment variables (removes potential duplicated prefix e.g. "SMTP_HOST=smtp.gmail.com")
 function getEnv(key) {
